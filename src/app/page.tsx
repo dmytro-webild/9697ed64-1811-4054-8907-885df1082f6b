@@ -72,11 +72,11 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/male-jeweler-working-shop_23-2150914162.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/male-jeweler-working-shop_23-2150914162.jpg?_wi=1",
           imageAlt: "Luxury home plumbing installation",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/nature-kitchen-flow-open-closeup_1203-5200.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/nature-kitchen-flow-open-closeup_1203-5200.jpg?_wi=1",
           imageAlt: "Professional plumbing service",
         },
         {
@@ -163,7 +163,7 @@ export default function LandingPage() {
           content: "Full-scale plumbing solutions for businesses and luxury properties.",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/male-plumber-working-fix-problems-client-s-house_23-2150990734.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/male-plumber-working-fix-problems-client-s-house_23-2150990734.jpg?_wi=1"
       imageAlt="Professional plumbing work"
       mediaAnimation="blur-reveal"
     />
@@ -215,7 +215,7 @@ export default function LandingPage() {
           quote: "EliteFlow solved my emergency leak within an hour. Incredible service.",
           tag: "Emergency",
           avatarSrc: "http://img.b2bpic.net/free-photo/front-view-mature-woman-bathrobe-holding-tablet_23-2148419299.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/male-jeweler-working-shop_23-2150914162.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/male-jeweler-working-shop_23-2150914162.jpg?_wi=2",
           imageAlt: "happy customer portrait",
         },
         {
@@ -226,7 +226,7 @@ export default function LandingPage() {
           quote: "The install was perfect. Very professional and tidy team.",
           tag: "Install",
           avatarSrc: "http://img.b2bpic.net/free-photo/man-showing-new-home-his-surprised-happy-girlfriend_74855-10259.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/nature-kitchen-flow-open-closeup_1203-5200.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/nature-kitchen-flow-open-closeup_1203-5200.jpg?_wi=2",
           imageAlt: "happy customer portrait",
         },
         {
@@ -237,7 +237,7 @@ export default function LandingPage() {
           quote: "Top-tier commercial work. Reliable and fast.",
           tag: "Commercial",
           avatarSrc: "http://img.b2bpic.net/free-photo/long-distance-relationship-partners-meeting_23-2149338627.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-man-working-as-plumber_23-2150746298.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/front-view-man-working-as-plumber_23-2150746298.jpg?_wi=1",
           imageAlt: "happy customer portrait",
         },
         {
@@ -248,7 +248,7 @@ export default function LandingPage() {
           quote: "Always consistent and high quality. EliteFlow is my go-to.",
           tag: "Service",
           avatarSrc: "http://img.b2bpic.net/free-photo/portrait-happy-cute-africanamerican-girl-smiling-pleased-showing-thumbsup-approval-lik_1258-149049.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/ceramic-house-porcelain-tub-modern_1203-4903.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/ceramic-house-porcelain-tub-modern_1203-4903.jpg?_wi=1",
           imageAlt: "happy customer portrait",
         },
         {
@@ -259,7 +259,7 @@ export default function LandingPage() {
           quote: "Transparent pricing, no hidden fees, premium work.",
           tag: "Repair",
           avatarSrc: "http://img.b2bpic.net/free-photo/young-woman-point-finger-you_93675-135553.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/male-plumber-working-fix-problems-client-s-house_23-2150990734.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/male-plumber-working-fix-problems-client-s-house_23-2150990734.jpg?_wi=2",
           imageAlt: "happy customer portrait",
         },
       ]}
@@ -277,7 +277,7 @@ export default function LandingPage() {
         {
           id: "m1",
           name: "David Flow",
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-man-working-as-plumber_23-2150746298.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/front-view-man-working-as-plumber_23-2150746298.jpg?_wi=2",
           imageAlt: "Technician",
         },
         {
@@ -420,7 +420,7 @@ export default function LandingPage() {
         placeholder: "How can we help you?",
         rows: 4,
       }}
-      imageSrc="http://img.b2bpic.net/free-photo/ceramic-house-porcelain-tub-modern_1203-4903.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/ceramic-house-porcelain-tub-modern_1203-4903.jpg?_wi=2"
       imageAlt="Contact us plumbing help"
     />
   </div>
