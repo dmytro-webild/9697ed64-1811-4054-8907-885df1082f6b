@@ -52,9 +52,9 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/male-jeweler-working-shop_23-2150914162.jpg",          imageAlt: "Luxury home plumbing installation"},
+          imageSrc: "http://img.b2bpic.net/free-photo/male-jeweler-working-shop_23-2150914162.jpg?_wi=1",          imageAlt: "Luxury home plumbing installation"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/nature-kitchen-flow-open-closeup_1203-5200.jpg",          imageAlt: "Professional plumbing service"}
+          imageSrc: "http://img.b2bpic.net/free-photo/nature-kitchen-flow-open-closeup_1203-5200.jpg?_wi=1",          imageAlt: "Professional plumbing service"}
       ]}
       mediaAnimation="slide-up"
       rating={5}
@@ -91,7 +91,7 @@ export default function LandingPage() {
         { id: "s4", title: "Water Heaters", content: "Expert installation and servicing for all modern water heater systems." },
         { id: "s5", title: "Commercial Plumbing", content: "Full-scale plumbing solutions for businesses and luxury properties." },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/male-plumber-working-fix-problems-client-s-house_23-2150990734.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/male-plumber-working-fix-problems-client-s-house_23-2150990734.jpg?_wi=1"
       imageAlt="Professional plumbing work"
       mediaAnimation="blur-reveal"
     />
@@ -119,11 +119,11 @@ export default function LandingPage() {
       textboxLayout="split"
       useInvertedBackground={false}
       testimonials={[
-        { id: "t1", name: "James Anderson", date: "Oct 2023", title: "Luxury Homeowner", quote: "EliteFlow solved my emergency leak within an hour. Incredible service.", tag: "Emergency", avatarSrc: "http://img.b2bpic.net/free-photo/front-view-mature-woman-bathrobe-holding-tablet_23-2148419299.jpg", imageSrc: "http://img.b2bpic.net/free-photo/male-jeweler-working-shop_23-2150914162.jpg", imageAlt: "happy customer portrait" },
-        { id: "t2", name: "Sarah Miller", date: "Sep 2023", title: "Kitchen Reno", quote: "The install was perfect. Very professional and tidy team.", tag: "Install", avatarSrc: "http://img.b2bpic.net/free-photo/man-showing-new-home-his-surprised-happy-girlfriend_74855-10259.jpg", imageSrc: "http://img.b2bpic.net/free-photo/nature-kitchen-flow-open-closeup_1203-5200.jpg", imageAlt: "happy customer portrait" },
-        { id: "t3", name: "Robert Smith", date: "Aug 2023", title: "Business Owner", quote: "Top-tier commercial work. Reliable and fast.", tag: "Commercial", avatarSrc: "http://img.b2bpic.net/free-photo/long-distance-relationship-partners-meeting_23-2149338627.jpg", imageSrc: "http://img.b2bpic.net/free-photo/front-view-man-working-as-plumber_23-2150746298.jpg", imageAlt: "happy customer portrait" },
-        { id: "t4", name: "Linda White", date: "Jul 2023", title: "Property Manager", quote: "Always consistent and high quality. EliteFlow is my go-to.", tag: "Service", avatarSrc: "http://img.b2bpic.net/free-photo/portrait-happy-cute-africanamerican-girl-smiling-pleased-showing-thumbsup-approval-lik_1258-149049.jpg", imageSrc: "http://img.b2bpic.net/free-photo/ceramic-house-porcelain-tub-modern_1203-4903.jpg", imageAlt: "happy customer portrait" },
-        { id: "t5", name: "Mark Wilson", date: "Jun 2023", title: "Homeowner", quote: "Transparent pricing, no hidden fees, premium work.", tag: "Repair", avatarSrc: "http://img.b2bpic.net/free-photo/young-woman-point-finger-you_93675-135553.jpg", imageSrc: "http://img.b2bpic.net/free-photo/male-plumber-working-fix-problems-client-s-house_23-2150990734.jpg", imageAlt: "happy customer portrait" },
+        { id: "t1", name: "James Anderson", date: "Oct 2023", title: "Luxury Homeowner", quote: "EliteFlow solved my emergency leak within an hour. Incredible service.", tag: "Emergency", avatarSrc: "http://img.b2bpic.net/free-photo/front-view-mature-woman-bathrobe-holding-tablet_23-2148419299.jpg", imageSrc: "http://img.b2bpic.net/free-photo/male-jeweler-working-shop_23-2150914162.jpg?_wi=2", imageAlt: "happy customer portrait" },
+        { id: "t2", name: "Sarah Miller", date: "Sep 2023", title: "Kitchen Reno", quote: "The install was perfect. Very professional and tidy team.", tag: "Install", avatarSrc: "http://img.b2bpic.net/free-photo/man-showing-new-home-his-surprised-happy-girlfriend_74855-10259.jpg", imageSrc: "http://img.b2bpic.net/free-photo/nature-kitchen-flow-open-closeup_1203-5200.jpg?_wi=2", imageAlt: "happy customer portrait" },
+        { id: "t3", name: "Robert Smith", date: "Aug 2023", title: "Business Owner", quote: "Top-tier commercial work. Reliable and fast.", tag: "Commercial", avatarSrc: "http://img.b2bpic.net/free-photo/long-distance-relationship-partners-meeting_23-2149338627.jpg", imageSrc: "http://img.b2bpic.net/free-photo/front-view-man-working-as-plumber_23-2150746298.jpg?_wi=1", imageAlt: "happy customer portrait" },
+        { id: "t4", name: "Linda White", date: "Jul 2023", title: "Property Manager", quote: "Always consistent and high quality. EliteFlow is my go-to.", tag: "Service", avatarSrc: "http://img.b2bpic.net/free-photo/portrait-happy-cute-africanamerican-girl-smiling-pleased-showing-thumbsup-approval-lik_1258-149049.jpg", imageSrc: "http://img.b2bpic.net/free-photo/ceramic-house-porcelain-tub-modern_1203-4903.jpg?_wi=1", imageAlt: "happy customer portrait" },
+        { id: "t5", name: "Mark Wilson", date: "Jun 2023", title: "Homeowner", quote: "Transparent pricing, no hidden fees, premium work.", tag: "Repair", avatarSrc: "http://img.b2bpic.net/free-photo/young-woman-point-finger-you_93675-135553.jpg", imageSrc: "http://img.b2bpic.net/free-photo/male-plumber-working-fix-problems-client-s-house_23-2150990734.jpg?_wi=2", imageAlt: "happy customer portrait" },
       ]}
       title="What Our Clients Say"
       description="Trusted by hundreds of homeowners for their premium property plumbing."
@@ -136,7 +136,7 @@ export default function LandingPage() {
       title="Our Expert Team"
       tag="Locally Trusted Experts"
       members={[
-        { id: "m1", name: "David Flow", imageSrc: "http://img.b2bpic.net/free-photo/front-view-man-working-as-plumber_23-2150746298.jpg", imageAlt: "Technician" },
+        { id: "m1", name: "David Flow", imageSrc: "http://img.b2bpic.net/free-photo/front-view-man-working-as-plumber_23-2150746298.jpg?_wi=2", imageAlt: "Technician" },
         { id: "m2", name: "Mike Elite", imageSrc: "http://img.b2bpic.net/free-photo/portrait-group-engineers-corporate-managers-standing-factory-looking-camera_637285-4148.jpg", imageAlt: "Technician" },
         { id: "m3", name: "Steve Pipes", imageSrc: "http://img.b2bpic.net/free-photo/sad-female-carpenter-holds-screwdriver-wears-tool-belt-waist-stand-handyman-with-shocked-expression_273609-8780.jpg", imageAlt: "Technician" },
         { id: "m4", name: "John Fix", imageSrc: "http://img.b2bpic.net/free-photo/male-female-workers-wearing-work-clothes_273609-11330.jpg", imageAlt: "Technician" },
@@ -192,7 +192,7 @@ export default function LandingPage() {
       ]}
       multiSelect={{ name: "service", label: "Select Service", options: ["Emergency Repair", "Installation", "Maintenance", "Consultation"] }}
       textarea={{ name: "message", placeholder: "How can we help you?", rows: 4 }}
-      imageSrc="http://img.b2bpic.net/free-photo/ceramic-house-porcelain-tub-modern_1203-4903.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/ceramic-house-porcelain-tub-modern_1203-4903.jpg?_wi=2"
       imageAlt="Contact us plumbing help"
     />
   </div>
