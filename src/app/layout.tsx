@@ -1,0 +1,54 @@
+import type { Metadata } from "next";
+import { Halant } from "next/font/google";
+import { Inter } from "next/font/google";
+import "./globals.css";
+import "@/lib/gsap-setup";
+import { ServiceWrapper } from "@/components/ServiceWrapper";
+import Tag from "@/tag/Tag";
+import { getVisualEditScript } from "@/utils/visual-edit-script";
+import { Mulish } from "next/font/google";
+
+
+
+export const metadata: Metadata = {
+  title: 'EliteFlow Plumbing | Premium Plumbing Services',
+  description: 'Professional luxury plumbing services. Trusted, licensed experts available 24/7 for emergency repairs, installations, and maintenance.',
+  keywords: ["luxury plumbing, emergency plumber, leak detection, water heater installation, EliteFlow plumbing"],
+  openGraph: {
+    "title": "EliteFlow Plumbing",
+    "description": "Professional luxury plumbing services.",
+    "siteName": "EliteFlow Plumbing",
+    "type": "website"
+  },
+};
+
+const mulish = Mulish({
+  variable: "--font-mulish",
+  subsets: ["latin"],
+});
+const inter = Inter({
+  variable: "--font-inter",
+  subsets: ["latin"],
+});
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en" suppressHydrationWarning>
+      <ServiceWrapper>
+        <body className={`${mulish.variable} ${inter.variable} antialiased`}>
+          <Tag />
+          {children}
+          <script
+              dangerouslySetInnerHTML={{
+                  __html: `${getVisualEditScript()}`
+              }}
+          />
+        </body>
+      </ServiceWrapper>
+    </html>
+  );
+}
